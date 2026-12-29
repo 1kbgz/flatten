@@ -1,6 +1,5 @@
-from flatten import *  # noqa
+from flatten import Example
 
 
-class TestAll:
-    def test_all(self):
-        pass
+def test_example():
+    assert str(Example("hello")) == "hello"

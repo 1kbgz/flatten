@@ -6,7 +6,7 @@ pub use example::Example;
 
 
 #[pymodule]
-fn flatten(_py: Python, m: &PyModule) -> PyResult<()> {
+fn flatten(m: &Bound<'_, PyModule>) -> PyResult<()> {
     // Example
     m.add_class::<Example>()?;
     Ok(())
